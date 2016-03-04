@@ -12,3 +12,10 @@ Director::getInstance()->replaceScene(TransitionSlideInR::create(0.5f, NextScene
 ```C++
 Director::getInstance()->replaceScene(TransitionSlideInL::create(0.5f, NextScene::createScene()));
 ```
+## 今のシーンを保存して遷移する方法
+```C++
+Director::getInstance()>pushScene(NextScene::createScene());
+```
+```C++
+Director::getInstance()>popScene(); // 直前にスタックに積まれたシーンに遷移する
+```
